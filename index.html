@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shah Rukh | Developer Portfolio and Case Studies</title>
+  <meta name="description" content="Shah Rukh studies Technology Management at The Islamia University of Bahawalpur. Explore his web development, AI and business systems projects.">
+  <meta name="theme-color" content="#faf8f3">
+  <meta property="og:title" content="Shah Rukh — Developer Portfolio and Case Studies">
+  <meta property="og:description" content="Explore Shah Rukh’s web projects, AI coursework and work in a family battery business.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#home">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M15 3 9 21"/></symbol>
+    <symbol id="spark" viewBox="0 0 40 40"><path d="M20 1C22 14 26 18 39 20 26 22 22 26 20 39 18 26 14 22 1 20 14 18 18 14 20 1Z" fill="var(--yellow)"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap top">
+      <a href="#home" class="brand" aria-label="Shah Rukh home"><img src="icon.svg" width="31" height="31" alt="">Shah Rukh<span>.</span></a>
+      <nav id="navigation" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact" class="mobile-contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <button class="icon theme" type="button" aria-label="Dark mode" aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path class="moon" d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2m0-16-2 2M6 18l-2 2"/></g></svg>
+        </button>
+        <a class="btn yellow" href="#contact">Let’s talk <svg aria-hidden="true"><use href="#mail"/></svg></a>
+        <button type="button" class="icon menu" aria-label="Menu" aria-expanded="false" aria-controls="navigation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/><use href="#cross"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="wrap hero" aria-labelledby="name" tabindex="-1">
+      <div>
+        <p class="hello">Business &amp; technology</p>
+        <h1 id="name">Shah Rukh<span>.</span></h1>
+        <p class="role"><strong>Technology Management</strong> student</p>
+        <p class="intro">I study how technology can help businesses run better. At my family’s battery business, I put that into practice by tracking stock, sales and warranty claims.</p>
+        <div class="buttons">
+          <a class="btn primary" href="#projects"><svg aria-hidden="true"><use href="#grid"/></svg>View projects</a>
+          <a class="btn" href="#contact"><svg aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
+        </div>
+      </div>
+      <div class="portrait"><img src="profile.webp" width="860" height="1002" fetchpriority="high" alt="Portrait of Shah Rukh"></div>
+    </section>
+    <section class="band" id="projects" aria-labelledby="project-heading">
+      <div class="wrap">
+        <div class="projects-top">
+          <h2 id="project-heading">Projects<svg aria-hidden="true"><use href="#spark"/></svg></h2>
+          <div class="filters" role="group" aria-label="Filter projects by skill">
+            <button type="button" aria-pressed="true">All</button>
+            <button type="button" aria-pressed="false">HTML</button>
+            <button type="button" aria-pressed="false">CSS</button>
+            <button type="button" aria-pressed="false">JavaScript</button>
+            <button type="button" aria-pressed="false">UI Design</button>
+            <button type="button" aria-pressed="false">AI &amp; Python</button>
+            <button type="button" aria-pressed="false">Business</button>
+          </div>
+        </div>
+        <p class="sr" role="status" id="count"></p>
+        <div class="projects">
+          <article data-id="web" data-skills="HTML,CSS,JavaScript,UI Design">
+            <img src="project-web.webp" width="1100" height="618" alt="Portfolio home page with Shah Rukh’s portrait and introduction." loading="lazy">
+            <div class="details">
+              <small>HTML5 · CSS3 · JavaScript</small>
+              <h3>Developer portfolio</h3>
+              <p>My final-term web project brings my coursework and business experience together in one responsive site.</p>
+              <button type="button" class="study" aria-label="View case study for Developer portfolio" aria-haspopup="dialog">View case study</button>
+            </div>
+          </article>
+          <article data-id="ocr" data-skills="HTML,CSS,AI &amp; Python">
+            <img src="project-ocr.webp" width="1060" height="663" alt="AI OCR interface with an image upload, translation selector and Process button." loading="lazy">
+            <div class="details">
+              <small>Python · Flask · EasyOCR</small>
+              <h3>OCR and translation</h3>
+              <p>Our diploma thesis reads English or Urdu text from images and translates it into three languages.</p>
+              <button type="button" class="study" aria-label="View case study for OCR and translation" aria-haspopup="dialog">View case study</button>
+            </div>
+          </article>
+          <article data-id="cnn" data-skills="AI &amp; Python">
+            <img src="project-cnn.webp" width="1100" height="557" alt="Training accuracy rises to 94% while test accuracy ends near 86% over ten epochs." loading="lazy">
+            <div class="details">
+              <small>Python · TensorFlow · CNN</small>
+              <h3>Chest X-ray classification</h3>
+              <p>A learning project in pneumonia detection that reached 86% accuracy on 624 test images.</p>
+              <button type="button" class="study" aria-label="View case study for Chest X-ray classification" aria-haspopup="dialog">View case study</button>
+            </div>
+          </article>
+          <article data-id="sst" data-skills="Business">
+            <img src="project-sst.svg" width="1100" height="618" alt="Arrivals feed current stock, which connects to sales and warranty claims" loading="lazy">
+            <div class="details">
+              <small>Excel · Process planning</small>
+              <h3>Stock and sales records</h3>
+              <p>A workbook for tracking inventory, cash, sales and warranty claims at Shahzad Shaheed Traders.</p>
+              <button type="button" class="study" aria-label="View case study for Stock and sales records" aria-haspopup="dialog">View case study</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="band" aria-labelledby="about-heading">
+      <div class="wrap split">
+        <h2 id="about-heading">About me<svg aria-hidden="true"><use href="#spark"/></svg></h2>
+        <div>
+          <p>I’m studying for a BBA (Hons) in Technology Management at The Islamia University of Bahawalpur. After studying pre-medical subjects, I realised I wanted to work at the intersection of business and technology.</p>
+          <p>At our family’s battery trading business, I see how one sale affects the stock on hand, the cash balance and the service we owe the customer. That experience led me to study intelligent systems. Next, I want to build my data analytics skills.</p>
+        </div>
+      </div>
+    </section>
+    <section id="education" class="band" aria-labelledby="education-heading">
+      <div class="wrap split">
+        <div><h2 id="education-heading">Education</h2>
+          <h3>BBA (Hons) Technology Management</h3>
+          <p>The Islamia University of Bahawalpur<br>2024–2028</p>
+          <h3>Earlier education</h3>
+          <p>Intermediate, Pre-Medical · BISE Multan, 2024<br>Matriculation, Science · BISE Multan, 2022</p>
+        </div>
+        <div>
+          <p><strong>3.71 / 4.00 CGPA</strong> after four semesters</p>
+          <ul class="grades" aria-label="Semester GPA out of four">
+            <li><span class="battery" aria-hidden="true"><i style="width:87%"></i></span><b>3.48</b> Fall 2024</li>
+            <li><span class="battery" aria-hidden="true"><i style="width:95.75%"></i></span><b>3.83</b> Spring 2025</li>
+            <li><span class="battery" aria-hidden="true"><i style="width:99.5%"></i></span><b>3.98</b> Fall 2025</li>
+            <li><span class="battery" aria-hidden="true"><i style="width:89.75%"></i></span><b>3.59</b> Spring 2026</li>
+          </ul>
+          <details>
+            <summary>Highest course marks</summary>
+            <table>
+              <thead><tr><th scope="col">Course</th><th scope="col">Marks / 100</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Human Resource Management</th><td>93</td></tr>
+                <tr><th scope="row">Data Structure and Algorithm</th><td>90</td></tr>
+                <tr><th scope="row">Principles of Marketing</th><td>90</td></tr>
+                <tr><th scope="row">Business Communication</th><td>90</td></tr>
+                <tr><th scope="row">Introduction to Business Finance</th><td>88</td></tr>
+                <tr><th scope="row">Object Oriented Programming</th><td>85</td></tr>
+              </tbody>
+            </table>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="experience" class="band" aria-labelledby="experience-heading">
+      <div class="wrap split">
+        <div><h2 id="experience-heading">Experience</h2>
+          <h3>Shahzad Shaheed Traders</h3>
+          <p>Family battery business · Wholesale and retail</p>
+        </div>
+        <div>
+          <p>I help our team receive new stock, dispatch wholesale orders and serve customers at the retail counter. I also keep daily sales, inventory and cash records up to date.</p>
+          <p>I set up a process for warranty claims, from receiving a faulty battery to recording the company’s decision. I also work on SST’s brand identity and Google Business Profile.</p>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="band" aria-labelledby="skill-heading">
+      <div class="wrap"><h2 id="skill-heading">Skills<svg aria-hidden="true"><use href="#spark"/></svg></h2>
+      <dl>
+        <div><dt>Web development</dt><dd>HTML5, CSS3, vanilla JavaScript and responsive UI design.</dd></div>
+        <div><dt>Programming</dt><dd>Python learning projects, C++ and object-oriented programming.</dd></div>
+        <div><dt>Business</dt><dd>Daily operations, record keeping, process planning, communication and presentations.</dd></div>
+        <div><dt>Tools &amp; AI</dt><dd>Visual Studio Code, Excel, TensorFlow, machine learning basics, AI assistants and Google Business Profile.</dd></div>
+      </dl></div>
+    </section>
+    <section id="certifications" class="band" aria-labelledby="cert-heading">
+      <div class="wrap split">
+        <h2 id="cert-heading">Certifications</h2>
+        <div>
+          <small>95.71% · Grade A+</small>
+          <h3>Diploma in Advanced Intelligent Systems and Emerging Technologies</h3>
+          <p>DiplomaX Online Learning Institute · October 2025 to May 2026 · 200 hours</p>
+          <p>Coursework included AI foundations, software engineering for intelligent systems, C++, chatbots, machine learning and deep learning.</p>
+          <h3>Life Savers Course</h3>
+          <p>Pakistan Life Savers Programme, Rescue 1122 · Completed in 2023</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap split">
+        <div>
+          <h2 id="contact-heading">Let’s talk<svg aria-hidden="true"><use href="#spark"/></svg></h2>
+          <p>For internships, projects or business conversations, send me an email.</p>
+          <a id="email" href="mailto:shahrukh.edu22@gmail.com">shahrukh.edu22@gmail.com</a>
+          <button type="button" id="copy">Copy address</button><span id="copied" role="status"></span>
+        </div>
+        <form novalidate>
+          <label for="sender">Name</label>
+          <input id="sender" name="sender" required minlength="2" maxlength="80" autocomplete="name" aria-describedby="sender-error">
+          <span class="error" id="sender-error"></span>
+          <label for="reply">Email</label>
+          <input id="reply" name="reply" type="email" maxlength="254" required autocomplete="email" aria-describedby="reply-error">
+          <span class="error" id="reply-error"></span>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" minlength="10" maxlength="2000" required aria-describedby="message-error"></textarea>
+          <span class="error" id="message-error"></span>
+          <p class="note" id="delivery">Review and send the prepared draft in your email app.</p>
+          <button type="submit" class="btn primary" disabled><svg aria-hidden="true"><use href="#mail"/></svg><span>Prepare message</span></button>
+          <div role="status" id="feedback"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2027 Shah Rukh</span><a href="#home">Back to top</a></footer>
+  <dialog aria-labelledby="case-title">
+    <div class="case">
+      <button type="button" class="icon close" aria-label="Close case study" autofocus><svg aria-hidden="true"><use href="#cross"/></svg></button>
+      <small>Case study</small>
+      <h2 id="case-title"></h2>
+      <h3>Problem</h3><p id="problem"></p>
+      <h3>Solution</h3><p id="solution"></p>
+      <h3 id="detail-title"></h3><p id="detail"></p>
+      <p id="access" class="note"></p>
+      <div class="buttons"><a id="ask" class="btn primary" href="#contact">Ask me about it</a><a id="live" class="btn primary">Live website</a><a id="repo" class="btn"><svg aria-hidden="true"><use href="#code"/></svg><span>GitHub repository</span></a></div>
+    </div>
+  </dialog>
+</body>
+</html>

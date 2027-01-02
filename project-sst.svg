@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 618" font-family="Manrope, 'DM Sans', Arial, sans-serif" font-weight="700" font-size="34" text-anchor="middle">
+  <rect width="1100" height="618" fill="#ebedf2"/>
+  <g stroke="#14213d" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M310 250H385M367 232l20 18-20 18M713 250H788M770 232l20 18-20 18M550 375v62M532 419l18 20 18-20"/>
+  </g>
+  <rect x="60" y="190" width="235" height="120" rx="12" fill="#fff"/><text x="177" y="262" fill="#14213d">Arrivals</text>
+  <rect x="520" y="112" width="60" height="16" rx="5" fill="#14213d"/>
+  <rect x="405" y="128" width="290" height="234" rx="18" fill="#14213d"/><rect x="421" y="196" width="258" height="150" rx="8" fill="#e09f1f"/><text x="550" y="284" fill="#14213d">Current stock</text>
+  <rect x="805" y="190" width="235" height="120" rx="12" fill="#fff"/><text x="922" y="262" fill="#14213d">Sales</text>
+  <rect x="405" y="455" width="290" height="100" rx="12" fill="#fff"/><text x="550" y="517" fill="#14213d">Claims</text>
+</svg>
